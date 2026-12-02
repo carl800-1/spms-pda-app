@@ -1,0 +1,20 @@
+# 本地构建工具链（JDK / Gradle / Android SDK，约 1.5GB，按 build.sh 自动下载）
+_tools/
+
+# Gradle 本地缓存与构建输出
+.gradle/
+app/build/
+build/
+local.properties
+
+# 构建日志
+*.log
+
+# APK 产物（用户要求不上传，构建脚本可随时再生成）
+dist/
+*.apk
+
+# Windows / 编辑器杂项
+Thumbs.db
+.DS_Store
+*.swp
